@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Système de Gestion de Bibliothèque (Java + JSON)
 
 ## Description
@@ -126,3 +127,7 @@ java -jar target/library-system-1.0.0.jar
 ## (Steve_Jorel) pour l'execution la commande est 
 mvn exec:java "-Dexec.mainClass=com.library.Main"
 ```
+=======
+# TP_POO_GESTION_D_UNE_BIBLIOTHEQUE
+Ce projet est une application Java de gestion de bibliothèque
+>>>>>>> ea8de7392cd63812357cb6fc74079b63577afe03
